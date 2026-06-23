@@ -1,2 +1,19 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+@import "tailwindcss";
+
+/* ডার্ক মোড ক্লাসের মাধ্যমে চালু করার জন্য */
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+
+  --color-primary: #00D991;
+  --breakpoint-xl: 1280px; 
+}
+
+/*  container */
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
